@@ -10,6 +10,14 @@
 
 A warm, clean A4 CV for HR business partners and people-operations managers. A three-line "How I work" profile and a People impact line (hires, retention, engagement) lead the page, followed by experience, programmes led with headcount and result, education, and certifications in a neat two-column grid. Rounded sans type in deep brown with a dusty apricot accent, single column, no photo.
 
+## Who this is for
+
+A warm, clean A4 CV for HR business partners and people-operations managers.
+
+## Keywords
+
+Rapport resume template, Rapport resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
